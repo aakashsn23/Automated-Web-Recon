@@ -54,7 +54,7 @@ Ensure you have the following open-source tools installed and available in your 
 
 
 
-git clone https://github.com/YOUR-USERNAME/Automated-Web-Recon.git
+git clone https://github.com/aakashsn23/Automated-Web-Recon.git
 cd Automated-Web-Recon
 
 ```
